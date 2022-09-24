@@ -32,7 +32,10 @@ sua operação.
 | Pontos de Inclusão | N/D |
 | Pontos de Extensão | N/D |
 
-![image](https://user-images.githubusercontent.com/57197419/192071937-1c4f5ec0-5322-45e8-9125-94b8c022c19c.png)
+### Fluxo Principal
+
+| Ações do Ator | Ações do Sistema |
+| --- | --- | 
 
 ## 1.3.2 CSU02 – Solicitar bilhete
 
