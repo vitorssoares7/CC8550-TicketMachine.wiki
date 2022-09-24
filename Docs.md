@@ -35,7 +35,9 @@ sua operação.
 ### Fluxo Principal
 
 | Ações do Ator | Ações do Sistema |
-| --- | --- | 
+| --- | --- |
+
+### Fluxo de Exceção 1: 3a. O Sistema não valida a nota de papel-moeda.
 
 ## 1.3.2 CSU02 – Solicitar bilhete
 
