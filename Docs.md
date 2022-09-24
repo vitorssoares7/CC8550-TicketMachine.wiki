@@ -119,15 +119,15 @@ sua operação.
 
 ![image](https://user-images.githubusercontent.com/57197419/192072191-158b093b-c3f1-4630-bba5-c132986d904b.png)
 
-## 2.3 Diagrama de Seqüência – Inserir dinheiro
+## 2.3 Diagrama de Sequência – Inserir dinheiro
 
 ![image](https://user-images.githubusercontent.com/57197419/192072217-e4556d83-ad9b-4e86-94e0-3f50c25fb128.png)
 
-## 2.4 Diagrama de Seqüência – Solicitar bilhete
+## 2.4 Diagrama de Sequência – Solicitar bilhete
 
 ![image](https://user-images.githubusercontent.com/57197419/192072234-e782bf24-5347-4eee-bdf2-4a41c00dadc6.png)
 
-## 2.5 Diagrama de Seqüência – Solicitar troco
+## 2.5 Diagrama de Sequência – Solicitar troco
 
 ![image](https://user-images.githubusercontent.com/57197419/192072268-f84eb250-444e-442d-bf41-c15253ff457d.png)
 
