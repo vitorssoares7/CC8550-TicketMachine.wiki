@@ -32,6 +32,37 @@ sua operação.
 
 ![image](https://user-images.githubusercontent.com/57197419/192071997-1024b175-c74b-4856-a4a6-f7d2005f3914.png)
 
+# 1.4 Protótipos
+
+## 1.4.1 Tela principal
+
+![image](https://user-images.githubusercontent.com/57197419/192072135-69ee0d4d-89ef-4a84-b20f-926ff052683c.png)
+
+# 2 Projeto Orientado a Objetos
+
+## 2.1 Diagrama de Classes Principal
+
+![image](https://user-images.githubusercontent.com/57197419/192072180-f628607d-e6ba-4d84-9478-87dc75c4fc2c.png)
+
+## 2.2 Diagrama de Classes de interação
+
+![image](https://user-images.githubusercontent.com/57197419/192072191-158b093b-c3f1-4630-bba5-c132986d904b.png)
+
+## 2.3 Diagrama de Seqüência – Inserir dinheiro
+
+![image](https://user-images.githubusercontent.com/57197419/192072217-e4556d83-ad9b-4e86-94e0-3f50c25fb128.png)
+
+## 2.4 Diagrama de Seqüência – Solicitar bilhete
+
+![image](https://user-images.githubusercontent.com/57197419/192072234-e782bf24-5347-4eee-bdf2-4a41c00dadc6.png)
+
+## 2.5 Diagrama de Seqüência – Solicitar troco
+
+![image](https://user-images.githubusercontent.com/57197419/192072268-f84eb250-444e-442d-bf41-c15253ff457d.png)
+
+É importante salientar que estes diagramas representam apenas o fluxo principal dos casos
+de uso.
+
 
 
 
