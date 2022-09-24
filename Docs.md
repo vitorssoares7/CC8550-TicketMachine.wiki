@@ -7,10 +7,12 @@ sua operação.
 
 # 1.1 Catálogo dos Atores
 
-![image](https://user-images.githubusercontent.com/57197419/192071617-9357a0d0-f5fd-4d87-b720-3982345f3735.png)
+| Ator | Descrição |
+| --- | --- |
+| Cliente | Usuário da máquina de vender bilhetes. |
 
 | Identificador | CSU01 |
-| ---| --- |
+| --- | --- |
 | Nome | Inserir dinheiro |
 | Atores | Cliente |
 | Sumário | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.|
