@@ -66,12 +66,37 @@ sua operação.
 | Pontos de Inclusão | N/D                                                              |
 | Pontos de Extensão | N/D                                                              |
 
+### Fluxo principal
+
+### Fluxo de Exceção 1: 2a. O saldo é insuficiente para emissão do bilhete.
+
+| Ações do Ator | Ações do Sistema                                 |
+|---------------|--------------------------------------------------|
+|               | 1. O Sistema informa que o saldo é insuficiente. |
+|               | 2. Volta ao passo 3 do Fluxo Principal.          |
+
 
 ## 1.3.2 CSU03 – Solicitar troco
 
-![image](https://user-images.githubusercontent.com/57197419/192071983-9a66a203-0926-4629-bc47-9b11efb8b412.png)
+| Identificador      | CSU03                                                                            |
+|--------------------|----------------------------------------------------------------------------------|
+| Nome               | Solicitar troco                                                                  |
+| Atores             | Cliente                                                                          |
+| Sumário            | O troco é devolvido. Vale ressaltar que o troco também é em nota de papel-moeda. |
+| Complexidade       | Fácil                                                                            |
+| Regras de Negócio  | N/D                                                                              |
+| Pré-condições      | N/D                                                                              |
+| Pós-condição       | O valor em nota de papel-moeda é devolvido e o saldo disponível é zerado.        |
+| Pontos de Inclusão | N/D                                                                              |
+| Pontos de Extensão | N/D                                                                              |
 
-![image](https://user-images.githubusercontent.com/57197419/192071997-1024b175-c74b-4856-a4a6-f7d2005f3914.png)
+### Fluxo principal
+
+| Ações do Ator                                                 | Ações do Sistema                                                                       |
+|---------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| 1. O Cliente solicita devolução do saldo restante como troco. | 2. O Sistema verifica o saldo e devolve a quantidade do saldo em notas de papel-moeda. |
+|                                                               | 3. O Sistema zera o valor do saldo.                                                    |
+|                                                               | 3. O sistema informa o saldo atual. Caso de Uso é encerrado.                           |
 
 # 1.4 Protótipos
 
