@@ -11,6 +11,15 @@ sua operação.
 | --- | --- |
 | Cliente | Usuário da máquina de vender bilhetes. |
 
+
+
+# 1.2 Diagrama dos Casos de Uso
+
+![image](https://user-images.githubusercontent.com/57197419/192071661-85dfd11e-bd6b-46e7-a9c7-d8ab88b83fc0.png)
+
+# 1.3 Especificação dos Casos de Uso
+## 1.3.1 CSU01 – Inserir dinheiro
+
 | Identificador | CSU01 |
 | --- | --- |
 | Nome | Inserir dinheiro |
@@ -22,15 +31,6 @@ sua operação.
 | Pós-condição | O valor inserido é adicionado ao saldo total disponível. |
 | Pontos de Inclusão | N/D |
 | Pontos de Extensão | N/D |
-
-# 1.2 Diagrama dos Casos de Uso
-
-![image](https://user-images.githubusercontent.com/57197419/192071661-85dfd11e-bd6b-46e7-a9c7-d8ab88b83fc0.png)
-
-# 1.3 Especificação dos Casos de Uso
-## 1.3.1 CSU01 – Inserir dinheiro
-
-![image](https://user-images.githubusercontent.com/57197419/192071788-caa8351a-df47-44da-bab6-045983c2d5b9.png)
 
 ![image](https://user-images.githubusercontent.com/57197419/192071937-1c4f5ec0-5322-45e8-9125-94b8c022c19c.png)
 
