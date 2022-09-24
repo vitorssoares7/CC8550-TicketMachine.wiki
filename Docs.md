@@ -9,6 +9,18 @@ sua operação.
 
 ![image](https://user-images.githubusercontent.com/57197419/192071617-9357a0d0-f5fd-4d87-b720-3982345f3735.png)
 
+| Identificador | CSU01 |
+| ---| --- |
+| Nome | Inserir dinheiro |
+| Atores | Cliente |
+| Sumário | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.|
+| Complexidade | Médio |
+| Regras de Negócio | N/D |
+| Pré-condições | N/D |
+| Pós-condição | O valor inserido é adicionado ao saldo total disponível. |
+| Pontos de Inclusão | N/D |
+| Pontos de Extensão | N/D |
+
 # 1.2 Diagrama dos Casos de Uso
 
 ![image](https://user-images.githubusercontent.com/57197419/192071661-85dfd11e-bd6b-46e7-a9c7-d8ab88b83fc0.png)
