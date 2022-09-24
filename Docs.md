@@ -6,6 +6,11 @@ máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante t
 sua operação.
 
 # 1.1 Catálogo dos Atores
+| sfsdfasdf | fdsafd | fdsasd | fdsa | asdf |
+|-----------|--------|--------|------|------|
+| asd       | sd     | sd     | sd   | sd   |
+| d         | ds     | d      | sd   | ds   |
+| ds        | ds     | sd     | ds   | sd   |
 
 | Ator | Descrição |
 | --- | --- |
